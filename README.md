@@ -67,6 +67,10 @@ The exe is written to `dist\LAT.exe`. If `ffmpeg.exe` is beside the script, it i
 - Resuming needs the server to support HTTP range requests; otherwise the download restarts safely.
 - Video support covers sites that yt-dlp recognizes. It does not bypass DRM or site access controls. Only download content you have the right to download.
 
+## Support this project
+
+LAT is free. If it saves you time, you can [sponsor my open-source work](https://github.com/sponsors/opaul-dev). Starring it, reporting bugs and sharing it help too.
+
 ## License
 
 [MIT](LICENSE)
