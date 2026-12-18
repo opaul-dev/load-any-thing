@@ -1,0 +1,21 @@
+# Download queue and settings (personal data)
+*.sqlite3
+*.sqlite3-journal
+
+# Unfinished downloads
+*.part
+
+# Build output and binaries (publish the exe as a GitHub Release instead)
+.build/
+dist/
+*.exe
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backups
+*-backup-*
